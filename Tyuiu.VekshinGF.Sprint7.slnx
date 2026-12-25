@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/application/">
+    <Project Path="Tyuiu.VekshinGF.Sprint7.Project.V6.Lib/Tyuiu.VekshinGF.Sprint7.Project.V6.Lib.csproj" />
+    <Project Path="Tyuiu.VekshinGF.Sprint7.Project.V6.Test/Tyuiu.VekshinGF.Sprint7.Project.V6.Test.csproj" />
+    <Project Path="Tyuiu.VekshinGF.Sprint7.Project.V6/Tyuiu.VekshinGF.Sprint7.Project.V6.csproj" />
+  </Folder>
+</Solution>
